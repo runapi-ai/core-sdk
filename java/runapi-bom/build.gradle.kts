@@ -11,7 +11,7 @@ javaPlatform {
 
 dependencies {
   constraints {
-    api("ai.runapi:runapi-core:0.11.0")
+    api("ai.runapi:runapi-core:0.12.0")
     api("ai.runapi:runapi-elevenlabs:0.2.0")
     api("ai.runapi:runapi-flux-kontext:0.2.0")
     api("ai.runapi:runapi-flux-2:0.3.0")
