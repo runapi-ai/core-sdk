@@ -57,7 +57,7 @@ options = RunApi::Core::RequestOptions.new(
 
 response = client.text_to_music.create(
   prompt: "A chill lo-fi beat",
-  model: "suno-v4.5-plus",
+  model: "suno-v6",
   vocal_mode: "instrumental",
   options: options
 )

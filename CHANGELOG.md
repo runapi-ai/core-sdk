@@ -1,5 +1,14 @@
 # Changelog
 
+## [java/v0.12.1](https://github.com/runapi-ai/core-sdk/releases/tag/java%2Fv0.12.1) - 2026-11-30
+
+### Added
+- Include LTX Video in the Java SDK BOM.
+
+### Changed
+- Include the image and video upscaling SDK in the RunAPI Java dependency BOM.
+
+
 ## [java/v0.12.0](https://github.com/runapi-ai/core-sdk/releases/tag/java%2Fv0.12.0) - 2026-11-04
 
 ### Added

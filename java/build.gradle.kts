@@ -10,7 +10,7 @@ plugins {
 }
 
 group = "ai.runapi"
-version = "0.12.0"
+version = "0.12.1"
 
 allprojects {
   group = rootProject.group
